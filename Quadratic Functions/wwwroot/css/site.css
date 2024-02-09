@@ -20,3 +20,16 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+ul#navigation .active{
+    font-weight: bold;
+} 
+
+.navbar a:hover{
+
+}
+
+.navbarBackgroundColor{
+    background-color: skyblue;
+}
+
