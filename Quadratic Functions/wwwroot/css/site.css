@@ -23,13 +23,17 @@ body {
 
 ul#navigation .active{
     font-weight: bold;
-} 
-
-.navbar a:hover{
-
 }
 
-.navbarBackgroundColor{
-    background-color: skyblue;
+.navbarButton {
+    background-color: lightblue;
+}
+
+.BlueBackground {
+    background-color: lightblue;
+}
+
+.navbarButton:hover {
+    background-color: blue;
 }
 
