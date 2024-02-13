@@ -18,7 +18,7 @@ namespace Quadratic_Functions.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Terms()
         {
             return View();
         }
