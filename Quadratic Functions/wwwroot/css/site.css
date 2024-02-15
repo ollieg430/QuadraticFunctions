@@ -34,25 +34,6 @@ ul#navigation .active{
 }
 
 .navbarButton:hover {
-    background-color: royalblue;
-    color: white;
-    font-weight:bold;
-    font-style:italic;
+    background-color: blue;
 }
 
-.navbarPadding{
-    margin: 5px;
-}
-
-.TextBlack{
-    color:black;
-}
-
-.navbarNoPadding {
-   padding-top:0rem;
-   padding-bottom:0rem;
-}
-
-.largePText{
-    font-size:20px;
-}
