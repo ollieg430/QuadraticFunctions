@@ -34,10 +34,7 @@ ul#navigation .active{
 }
 
 .navbarButton:hover {
-    background-color: royalblue;
-    color: white;
-    font-weight:bold;
-    font-style:italic;
+    background-color: blue;
 }
 
 .navbarPadding{
@@ -55,8 +52,4 @@ ul#navigation .active{
 
 .largePText{
     font-size:20px;
-}
-
-.boldText{
-    font-weight: bold;
 }
