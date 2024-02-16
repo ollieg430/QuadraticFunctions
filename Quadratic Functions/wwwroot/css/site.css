@@ -21,12 +21,12 @@ body {
   margin-bottom: 60px;
 }
 
-ul#navigation .active{
-    font-weight: bold;
-}
 
 .navbarButton {
     background-color: lightblue;
+    color: black;
+    padding-left: 2rem;
+    padding-right: 2rem;
 }
 
 .BlueBackground {
@@ -35,15 +35,17 @@ ul#navigation .active{
 
 .navbarButton:hover {
     background-color: blue;
+    font-weight: bold;
+    font-style: italic;
+    color: white;
+    padding-left: 0rem;
+    padding-right: 0rem;
 }
 
 .navbarPadding{
     margin: 5px;
 }
 
-.TextBlack{
-    color:black;
-}
 
 .navbarNoPadding {
    padding-top:0rem;
@@ -52,4 +54,17 @@ ul#navigation .active{
 
 .largePText{
     font-size:20px;
+}
+
+.sidePadding{
+    padding-left:1.5rem;
+    padding-right:1.5rem;
+}
+
+.navbarButton.active, .navbarButton:active{
+    color:black!important;
+}
+
+.hugeText{
+    font-size:35px;
 }
